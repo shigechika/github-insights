@@ -11,16 +11,16 @@ English | [日本語](README.ja.md)
 <!-- CHARTS:START -->
 ## Insights
 
-> Last updated: 2026-12-07T20:59:48Z
+> Last updated: 2026-12-08T19:45:06Z
 
 ### Views by Repository
 
 ```mermaid
 xychart-beta horizontal
-    title "Views by Repository (265 days)"
+    title "Views by Repository (266 days)"
     x-axis ["mcp-stdio", "jquants-mcp", "junos-ops", "gws-mcp", "github-insights", "junos-mcp", "keycloak-mcp", "aruba-central-mcp"]
     y-axis "Views"
-    bar [2794, 2668, 1121, 776, 630, 536, 533, 443]
+    bar [2797, 2668, 1123, 776, 630, 537, 536, 444]
 ```
 
 ### Daily Views
@@ -33,9 +33,9 @@ config:
 ---
 xychart-beta horizontal
     title "Daily Views (Last 30 days)"
-    x-axis ["11-07", "11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06"]
+    x-axis ["11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07"]
     y-axis "Views"
-    bar [17, 22, 18, 17, 39, 13, 5, 7, 21, 15, 8, 8, 24, 21, 20, 19, 18, 15, 9, 27, 45, 14, 27, 28, 12, 82, 28, 18, 5, 10]
+    bar [22, 18, 17, 39, 13, 5, 7, 21, 15, 8, 8, 24, 21, 20, 19, 18, 15, 9, 27, 45, 14, 27, 28, 12, 82, 28, 18, 5, 10, 15]
 ```
 
 ### Daily Ranking
@@ -57,10 +57,10 @@ xychart-beta horizontal
 
 ```mermaid
 xychart-beta horizontal
-    title "Clones by Repository (265 days)"
+    title "Clones by Repository (266 days)"
     x-axis ["jquants-mcp", "mcp-stdio", "keycloak-mcp", "gws-mcp", "github-insights", "junos-ops", "junos-mcp", "gwsadm-mcp"]
     y-axis "Clones"
-    bar [29539, 27969, 8687, 7440, 7201, 6385, 5724, 5586]
+    bar [29548, 27971, 8690, 7444, 7250, 6388, 5727, 5588]
 ```
 
 ### Repositories
