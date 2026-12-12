@@ -11,7 +11,7 @@ English | [日本語](README.ja.md)
 <!-- CHARTS:START -->
 ## Insights
 
-> Last updated: 2026-12-11T00:36:39Z
+> Last updated: 2026-12-12T00:47:37Z
 
 ### Views by Repository
 
@@ -20,7 +20,7 @@ xychart-beta horizontal
     title "Views by Repository (270 days)"
     x-axis ["mcp-stdio", "jquants-mcp", "junos-ops", "gws-mcp", "github-insights", "junos-mcp", "keycloak-mcp", "aruba-central-mcp"]
     y-axis "Views"
-    bar [2798, 2669, 1126, 776, 630, 538, 537, 447]
+    bar [2801, 2672, 1127, 776, 630, 539, 537, 449]
 ```
 
 ### Daily Views
@@ -35,7 +35,7 @@ xychart-beta horizontal
     title "Daily Views (Last 30 days)"
     x-axis ["11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11"]
     y-axis "Views"
-    bar [13, 5, 7, 21, 15, 8, 8, 24, 21, 20, 19, 18, 15, 9, 27, 45, 14, 27, 28, 12, 82, 28, 18, 5, 10, 15, 14, 0, 0, 0]
+    bar [13, 5, 7, 21, 15, 8, 8, 24, 21, 20, 19, 18, 15, 9, 27, 45, 14, 27, 28, 12, 82, 28, 18, 5, 10, 15, 14, 13, 0, 0]
 ```
 
 ### Daily Ranking
@@ -60,7 +60,7 @@ xychart-beta horizontal
     title "Clones by Repository (270 days)"
     x-axis ["jquants-mcp", "mcp-stdio", "keycloak-mcp", "gws-mcp", "github-insights", "junos-ops", "junos-mcp", "gwsadm-mcp"]
     y-axis "Clones"
-    bar [29568, 27988, 8702, 7450, 7271, 6394, 5736, 5596]
+    bar [29595, 28010, 8707, 7459, 7279, 6482, 5749, 5602]
 ```
 
 ### Repositories
