@@ -11,7 +11,7 @@ English | [日本語](README.ja.md)
 <!-- CHARTS:START -->
 ## Insights
 
-> Last updated: 2026-12-17T14:36:06Z
+> Last updated: 2026-12-17T23:02:46Z
 
 ### Views by Repository
 
@@ -60,7 +60,7 @@ xychart-beta horizontal
     title "Clones by Repository (275 days)"
     x-axis ["jquants-mcp", "mcp-stdio", "keycloak-mcp", "gws-mcp", "github-insights", "junos-ops", "junos-mcp", "gwsadm-mcp"]
     y-axis "Clones"
-    bar [29705, 28166, 8781, 7495, 7372, 6531, 5821, 5660]
+    bar [29705, 28166, 8781, 7495, 7395, 6531, 5821, 5660]
 ```
 
 ### Repositories
